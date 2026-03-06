@@ -1,0 +1,32 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# Database
+sqlalchemy[asyncio]>=2.0.36
+asyncpg>=0.30.0
+aiosqlite>=0.22.0
+alembic>=1.14.0
+
+# AI / Claude
+anthropic>=0.42.0
+
+# PDF / OCR
+PyMuPDF>=1.25.0
+Pillow>=11.0.0
+
+# Report generation
+reportlab>=4.3.0
+
+# Fuzzy matching (duplicate detection)
+thefuzz>=0.22.0
+python-Levenshtein>=0.26.0
+
+# Redis (job queue)
+redis>=5.2.0
+
+# Utilities
+python-dotenv>=1.0.1
+python-multipart>=0.0.18
+httpx>=0.28.0

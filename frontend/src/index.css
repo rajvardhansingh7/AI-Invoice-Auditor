@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0A0A0F;
+  --color-surface: #111118;
+  --color-surface-hover: #1a1a24;
+  --color-accent: #00D4AA;
+  --color-accent-dim: #00A88A;
+  --color-danger: #FF4444;
+  --color-warning: #FFB800;
+  --color-success: #00D4AA;
+  --color-text-primary: #E8E8F0;
+  --color-text-muted: #6B6B8A;
+  --color-border: rgba(255, 255, 255, 0.06);
+  --color-border-strong: rgba(255, 255, 255, 0.12);
+  --font-family-heading: 'Syne', sans-serif;
+  --font-family-mono: 'JetBrains Mono', monospace;
+  --font-family-body: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font-family-body);
+  background-color: var(--color-primary);
+  color: var(--color-text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-heading);
+}
+
+/* Custom scrollbar for the dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-text-muted);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-primary);
+}

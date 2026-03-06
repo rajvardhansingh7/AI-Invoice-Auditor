@@ -1,0 +1,5 @@
+Project: AI Invoice Auditor
+Stack: FastAPI (backend) + React/Vite (frontend) + PostgreSQL + Claude claude-opus-4-6
+Key rule: The audit intelligence lives in backend/services/auditor.py — never simplify this file
+Always import API key from config.py, never inline it
+Run backend on port 8000, frontend on port 5173
